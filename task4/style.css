@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #6f5656;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#myForm{
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #472525;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(31, 17, 17, 0.1);
+}
+#name{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #370909;
+    border-radius: 3px;
+}
+#password{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #370909;
+    border-radius: 3px;
+}
+button {
+    padding : 10px;
+    width: 100%;
+    background-color: rgb(173, 65, 41);
+    color: #fff;
+    border: none;
+}
+#message{
+    color:rgb(255, 3, 3);
+    margin-top: 5px;
+    margin-left: 40px;
+
+}

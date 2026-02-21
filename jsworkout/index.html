@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checker</title>
+    <link rel="stylesheet" href="../jsworkout/style.css">
+</head>
+<body>
+
+    <h2>Email Validation Check</h2>
+
+    <input type="text" id="email" placeholder="Enter your email">
+    <button onclick="validEmail()">Submit</button>
+
+    <p id="result"></p>
+
+</br>
+    <h2>PassWord Check</h2>
+
+    <input type="text" id="password" placeholder="Enter your password">
+    <button onclick="validPassword()">Submit</button>
+
+    <p id="result2"></p>
+
+    <script>
+        function validEmail() {
+            var email = document.getElementById("email").value;
+            
+            var pattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+            if (pattern.test(email)) {
+                document.getElementById("result").innerHTML = "Valid Email Address";
+                document.getElementById("result").style.color = "green";
+            } else {
+                document.getElementById("result").innerHTML = "Invalid Email Address";
+                document.getElementById("result").style.color = "red";
+            }
+        }
+        function validPassword() {
+            var password = document.getElementById("password").value;
+            
+            var pattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+            if(password.length < 3){
+                document.getElementById("result2").innerHTML = "Password is Weak";
+                document.getElementById("result2").style.color = "red";
+            }
+            else if(password.length < 6){
+                document.getElementById("result2").innerHTML = "Password is Modrate";
+                document.getElementById("result2").style.color = "orange";
+            }
+            else {
+                document.getElementById("result2").innerHTML = "Password is Strong";
+                document.getElementById("result2").style.color = "green";
+            }
+        }
+    </script>
+</body>
+</html>

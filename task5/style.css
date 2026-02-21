@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #1c6636;
+    color: rgb(33, 193, 193);
+    display: flex;
+    justify-content: center;   /* Horizontal center */
+    align-items: center;       /* Vertical center */
+    height: 100vh;             /* Full screen height */
+    margin: 0;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    margin-top: 50px;
+}
+#textInput{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    width: 70%;
+    height: 250px;
+    /* margin: 30 auto; */
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(64, 80, 106);
+}
+p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
